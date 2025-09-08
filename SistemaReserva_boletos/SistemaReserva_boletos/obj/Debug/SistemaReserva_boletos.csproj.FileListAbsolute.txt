@@ -1,0 +1,10 @@
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\obj\Debug\SistemaReserva_boletos.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\obj\Debug\SistemaReserva_boletos.Properties.Resources.resources
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\obj\Debug\SistemaReserva_boletos.csproj.GenerateResource.cache
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\obj\Debug\SistemaReserva_boletos.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\bin\Debug\SistemaReserva_boletos.exe.config
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\bin\Debug\SistemaReserva_boletos.exe
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\bin\Debug\SistemaReserva_boletos.pdb
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\obj\Debug\SistemaReserva_boletos.Form1.resources
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\obj\Debug\SistemaReserva_boletos.exe
+C:\Users\user\OneDrive\Documents\POE\Parcial1-POE\SistemaReserva_boletos\SistemaReserva_boletos\obj\Debug\SistemaReserva_boletos.pdb
